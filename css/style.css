@@ -8,6 +8,10 @@ nav a {
     padding: 10px 40px;
 }
 
+.mobile {
+    display: none;
+}
+
 nav a:hover {
     text-shadow: 0px 0px 1px rgb(20, 70, 20);
 }
@@ -154,4 +158,64 @@ main {
 
 #multicol {
     overflow: auto;
+}
+
+@media screen and (max-width:1024px) {
+    nav {
+        float: none;
+    }
+
+    nav ul li {
+        display: inline-block;
+    }
+
+    footer nav ul li {
+        display: block;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+    
+    nav a{
+        padding: 10px 30px;
+    }
+
+    #categories section {
+        float:none;
+        width:100%;
+    }
+}
+
+@media screen and (max-width:760px) {
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+    }
+
+    nav {
+        border-bottom: 1px solid rgb(158, 194, 143);
+    }
+
+    .item25 {
+        width: 50%;
+    }
+
+    nav ul li {
+        display: block;
+    }
+
+    #categories img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .item33 {
+        float: none;
+        display: block;
+        padding-left: 40%;
+    }
 }
